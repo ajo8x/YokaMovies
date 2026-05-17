@@ -1,0 +1,367 @@
+body {
+  background-color: #0d0d0d;
+  color: #ffffff;
+  font-family: 'Cairo', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px;
+  background-color: #111;
+  border-bottom: 1px solid #222;
+  gap: 40px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 48px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+h1 a {
+  text-decoration: none;
+  color: inherit;
+}
+
+h1 a:hover {
+  opacity: 0.8;
+}
+
+.yoka {
+  color: #e9a00e;
+}
+
+.movies {
+  color: #ffffff;
+}
+
+/* move anime and ser */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+  justify-content: center;
+}
+
+nav li a {
+  text-decoration: none;
+  color: #e9a00e;               
+  font-weight: 600;
+  font-size: 18px;
+  transition: color 0.3s ease, transform 0.3s ease;
+  display: inline-block;        
+}
+
+nav li a:hover {
+  color: #ff4444;               
+  transform: scale(1.05);
+}
+
+/*search par*/ 
+.search-bar {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.search-input-group {
+  display: flex;
+  width: 100%;
+}
+
+.search-input-group input {
+  flex: 1;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px 0 0 6px;
+  background-color: #0b0b0b;
+  color: #eee;
+  font-size: 14px;
+}
+
+.search-input-group input::placeholder {
+  color: #888;
+}
+
+.search-input-group button {
+  background-color: #ffcc00;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 0 6px 6px 0;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.search-input-group button:hover {
+  background-color: #ffdd33;
+}
+
+.suggestions {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background-color: #1a1a1a;
+  border-radius: 6px;
+  margin-top: 4px;
+  box-shadow: 0 0 10px rgba(255, 0, 0, 0.3);
+  max-height: 300px;
+  overflow-y: auto;
+  z-index: 1000;
+  display: none;
+}
+
+.suggestion-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.suggestion-item:hover {
+  background-color: #ff4444;
+  color: #fff;
+}
+
+.suggestion-item img {
+  width: 40px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.suggestion-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.suggestion-info span {
+  font-size: 14px;
+  color: #eee;
+}
+
+.suggestion-info .meta {
+  font-size: 12px;
+  color: #aaa;
+}
+
+.search-bar input,
+.search-group input {
+  padding: 10px 16px;
+  border-radius: 6px;
+  border: none;
+  font-size: 16px;
+  background-color: #222;
+  color: #fff;
+  width: 400px;
+}
+.search-bar button,
+.search-group button {
+  padding: 10px 16px;
+  background-color: #e9a00e;
+  color: #000;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.search-bar button:hover,
+.search-group button:hover {
+  background-color: #ffe83c;
+  color: #fff;
+}
+
+/* Suggestions List */
+.suggestions-list {
+  position: absolute;
+  top: 10%;
+  left: 0;
+  width: 100%;
+  background: #1a1a1a;
+  max-height: 500px;  
+}
+
+
+.suggestion-item {
+  display: flex;
+  align-items: center;
+  padding: 6px;
+  cursor: pointer;
+  border-bottom: 1px solid #333;
+}
+
+.suggestion-item img {
+  width: 40px;
+  height: 60px;
+  object-fit: cover;
+  margin-right: 10px;
+}
+
+.suggestion-item:hover {
+  background: #333;
+}
+
+.suggestion-title {
+  font-size: 14px;
+  color: #fff;
+}
+
+.suggestion-year {
+  font-size: 12px;
+  color: #aaa;
+}
+
+/* new */
+.intro-section {
+  position: relative;
+  text-align: center;
+  padding: 100px 20px 80px;
+  background: url('data/bg.jpg') no-repeat center center;
+  background-size: cover;
+  color: #eee;
+  border-bottom: 1px solid #222;
+}
+.intro-section h1 {
+  font-size: 42px;
+  margin-bottom: 20px;
+  color: #e9a00e;                   
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.intro-section p {
+  font-size: 20px;
+  margin-bottom: 40px;
+  color: #aaa;                     
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-top: 25px;
+  margin-bottom: 10%;
+}
+
+.social-links a {
+  color: #e9a00e;                 
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.social-links a:hover {
+  color: #ff4444;                
+  transform: scale(1.05);         
+}
+
+footer {
+  flex: 1;
+  text-align: center;
+  padding: 20px;
+  background-color: #111;
+  color: #666;
+  font-size: 12px;
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+  .header-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+  }
+
+  h1 {
+    font-size: 28px;
+    text-align: center;
+  }
+
+  nav ul {
+    flex-direction: row;
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  nav li a {
+    font-size: 14px;
+  }
+
+  /* Search bar shrinks */
+  .search-bar {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .search-input-group {
+    flex-direction: row;
+    width: 100%;
+  }
+
+  .search-input-group input {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .search-input-group button {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  /* Intro section text scales */
+  .intro-section {
+    padding: 60px 15px;
+    background-position: center;
+    background-size: cover;
+  }
+
+  .intro-section h1 {
+    font-size: 26px;
+    margin-bottom: 16px;
+  }
+
+  .intro-section p {
+    font-size: 14px;
+    margin-bottom: 24px;
+    max-width: 90%;
+    line-height: 1.4;
+  }
+
+  /* Social links stack */
+  .social-links {
+    flex-direction: row;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .social-links a {
+    font-size: 14px;
+  }
+
+  /* Footer smaller */
+  footer {
+    font-size: 12px;
+    padding: 12px;
+  }
+}

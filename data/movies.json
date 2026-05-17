@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Havoc",
+    "slug": "havoc",
+    "poster": "https://image.tmdb.org/t/p/w500/ubP2OsF3GlfqYPvXyLw9d78djGX.jpg",
+    "background": "data/bg.jpg",
+    "genre": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "length": "107 mins",
+    "rating": 6.4,
+    "year": "2025",
+    "language": "EN",
+    "age": "PG-13",
+    "type": "Movie",
+    "description": "No description available.",
+    "videoId": "",
+    "director": "Gareth Evans",
+    "cast": [
+      "Tom Hardy",
+      "Jessie Mei Li",
+      "Timothy Olyphant",
+      "Forest Whitaker",
+      "Justin Cornwell"
+    ],
+    "trailer": "https://www.youtube.com/embed/6txjTWLoSc8"
+  }
+]

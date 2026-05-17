@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html long="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>YoKaMovies</title>
+    <link rel="stylesheet" href="movies.css" />
+    <link rel="apple-touch-icon" sizes="512x512" href="data/favicom.png">
+    <link rel="icon" type="image/png" href="data/favicom.png">
+</head>
+<body>
+    <header>
+    <div class="header-container">
+        <h1>
+        <a href="index.html">
+            <span class="yoka">YoKa</span><span class="movies">Movies</span>
+        </a>
+        </h1>
+            <section class="search-bar">
+            <div class="search-input-group">
+                <input type="text" id="searchInput" placeholder="Search movies or series..." />
+                <button id="searchBtn">Search</button>
+            </div>
+            <div id="searchSuggestions" class="suggestions"></div>
+            </section>
+        <nav aria-label="Main navigation">
+        <ul>
+            <li><a href="movies.html" data-type="Movie">Movies</a></li>
+            <li><a href="series.html" data-type="Series">Series</a></li>
+            <li><a href="#" data-type="Anime">Soon</a></li>
+        </ul>
+        </nav>
+    </div>
+    </header>
+
+    <main>
+        <h2 style="text-align:center; margin-top:40px;">🎬 Featured Series</h2>
+        <section class="movie-grid" id="series-grid"></section>
+    </main>
+
+
+    <footer>
+        <p>&copy; 2024 YoKaMovies. All rights reserved.</p>
+    </footer>
+    <script src="series.js"></script>
+    <script src="index.js"></script>   
+</body>
+</html>
